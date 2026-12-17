@@ -61,7 +61,7 @@ System Design · Backend Architecture · Performance Optimization · AI Integrat
   <img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </a>
 &nbsp;
-<a href="https://ghanshyam-portfolio-rust.vercel.app/">
+<a href="https://ghanshyamsatote-portfolio.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
 
