@@ -14,7 +14,7 @@
 &nbsp; · &nbsp;
 <a href="https://github.com/Ghnashymsatote">GitHub</a>
 &nbsp; · &nbsp;
-<a href="https://www.linkedin.com/in/ghanshyam-satote-64b73827a">LinkedIn</a>
+<a href="https://ghanshyamsatote-portfolio.vercel.app/">LinkedIn</a>
 
 </div>
 
