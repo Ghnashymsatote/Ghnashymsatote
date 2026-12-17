@@ -10,11 +10,11 @@
   Building reliable APIs, scalable applications, and business systems.
 </p>
 
-<a href="https://ghanshyam-portfolio-rust.vercel.app/">Portfolio</a>
+<a href="https://ghanshyamsatote-portfolio.vercel.app/">Portfolio</a>
 &nbsp; · &nbsp;
 <a href="https://github.com/Ghnashymsatote">GitHub</a>
 &nbsp; · &nbsp;
-<a href="https://ghanshyamsatote-portfolio.vercel.app/">LinkedIn</a>
+<a href="https://www.linkedin.com/in/ghanshyam-satote-64b73827a/">LinkedIn</a>
 
 </div>
 
